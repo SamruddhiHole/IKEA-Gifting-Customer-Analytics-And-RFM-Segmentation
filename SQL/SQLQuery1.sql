@@ -1,0 +1,4 @@
+CREATE DATABASE EcommerceCustomerAnalytics
+SELECT COUNT(*) AS Rows_2009_2010 FROM dbo.[Year 2009-2010];
+SELECT COUNT(*) AS Rows_20010_2011 FROM dbo.[Year 2010-2011];
+
