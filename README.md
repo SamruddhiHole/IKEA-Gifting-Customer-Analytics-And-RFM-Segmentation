@@ -150,7 +150,7 @@ The project includes an interactive three-page Power BI dashboard.
 2. Business Overview
 3. RFM Analysis
 
-*(https://github.com/SamruddhiHole/IKEA-Gifting-Customer-Analytics-RFM-Segmentation/blob/main/Power%20BI%20Screenshot/Business%20Overview-Customer.png)*
+https://github.com/SamruddhiHole/IKEA-Gifting-Customer-Analytics-RFM-Segmentation/blob/main/Power%20BI%20Screenshot/Business%20Overview-Customer.png
 
 ---
 
